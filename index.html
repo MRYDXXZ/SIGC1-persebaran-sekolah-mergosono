@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Peta Tematik Persebaran Sekolah - Kel. Mergosono</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+<!-- THEME TOGGLE -->
+<div class="theme-toggle">
+  <button id="themeToggle" class="theme-btn" title="Ubah Mode">
+    <i class="fas fa-moon"></i>
+  </button>
+</div>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-content">
+    <h1>Peta Tematik Persebaran Sekolah</h1>
+    <p>Kelurahan Mergosono | Mata Kuliah Sistem Informasi Geografis (SIG)</p>
+  </div>
+</header>
+
+<!-- DESKRIPSI -->
+<section class="card" id="deskripsi">
+  <div class="card-header">
+    <h2><i class="fas fa-book"></i> Deskripsi Proyek</h2>
+  </div>
+  <p>
+ Proyek ini difokuskan pada pemetaan dan visualisasi spasial persebaran lembaga pendidikan 
+ di wilayah Kelurahan Mergosono dengan memanfaatkan 
+ teknologi Sistem Informasi Geografis (SIG). Melalui pendekatan peta tematik, 
+ penelitian ini berupaya menyajikan representasi visual yang akurat mengenai 
+ letak geografis sekolah, mulai dari tingkat dasar hingga menengah. 
+ Pemanfaatan data spasial dalam studi ini tidak hanya bertujuan untuk mendokumentasikan koordinat lokasi, 
+ tetapi juga untuk menganalisis pola distribusi dan keterjangkauan institusi pendidikan guna mendukung 
+ perencanaan sarana prasarana wilayah yang lebih terukur di masa depan.
+  </p>
+</section>
+
+<!-- TUJUAN -->
+<section class="card" id="tujuan">
+  <div class="card-header">
+    <h2><i class="fas fa-target"></i> Tujuan dan Manfaat</h2>
+  </div>
+  <div class="content-grid">
+    <div class="benefit-item">
+      <i class="fas fa-map"></i>
+      <h3>Visualisasi Spasial</h3>
+      <p>Mengetahui pola persebaran sekolah di Kelurahan Mergosono secara detail</p>
+    </div>
+    <div class="benefit-item">
+      <i class="fas fa-chart-bar"></i>
+      <h3>Perencanaan Pendidikan</h3>
+      <p>Mendukung perencanaan pendidikan dan pengembangan wilayah</p>
+    </div>
+    <div class="benefit-item">
+      <i class="fas fa-graduation-cap"></i>
+      <h3>Pembelajaran Praktis</h3>
+      <p>Melatih penerapan SIG dalam studi kasus nyata di tingkat lokal</p>
+    </div>
+  </div>
+</section>
+
+<!-- PETA SECTION -->
+<section class="card grid-2" id="peta">
+  <div class="peta-item">
+    <h2><i class="fas fa-image"></i> Peta Tematik (Statis)</h2>
+    <div class="map-preview">
+      <img src="images/PETA_SEKOLAH_MGSN.jpg" alt="Peta Persebaran Sekolah Mergosono" />
+    </div>
+    <p class="small-text">Gambar peta tematik persebaran sekolah</p>
+  </div>
+
+  <div class="peta-item">
+    <h2><i class="fas fa-globe"></i> Peta Interaktif</h2>
+    <div class="map-preview">
+      <img src="images/PETA_SEKOLAH_MGSN.jpg" alt="Peta Interaktif Persebaran Sekolah" />
+    </div>
+    <p>Akses peta interaktif dengan fitur zoom dan informasi detail setiap lokasi sekolah.</p>
+    <div class="button-group">
+      <a href="mapp.html" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+        <i class="fas fa-map-location-dot"></i> Buka Peta
+      </a>
+      <a href="images/PETA_SEKOLAH_MGSN.jpg" class="btn btn-outline" download="peta-persebaran-sekolah">
+        <i class="fas fa-download"></i> Download
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- DAFTAR SEKOLAH -->
+<section class="card" id="daftar-sekolah">
+  <div class="card-header">
+    <h2><i class="fas fa-school"></i> Daftar Sekolah</h2>
+  </div>
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th>No</th>
+          <th>Nama Sekolah</th>
+          <th>Jenjang</th>
+          <th>Alamat</th>
+          <th>Google Maps</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>TK MARDI UTAMI</td>
+          <td>TK</td>
+          <td>Balai Rw.3, Mergosono, Malang, Kota Malang, Jawa Timur 65148</td>
+          <td><a href="https://maps.app.goo.gl/szaHR9ZokXu5HKV8A" target="_blank" class="map-link"><i class="fas fa-map-pin"></i></a></td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>SD MUHAMMADIYAH 06</td>
+          <td>SD</td>
+          <td>Mergosono, Kec. Kedungkandang, Kota Malang, Jawa Timur 65134</td>
+          <td><a href="https://maps.app.goo.gl/zx8qFssJgxHtyENC7" target="_blank" class="map-link"><i class="fas fa-map-pin"></i></a></td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>SD NU BAHRUL ULUM</td>
+          <td>SD</td>
+          <td>Gg. 7 No.48, Mergosono, Kec. Kedungkandang, Kota Malang, Jawa Timur 65134</td>
+          <td><a href="https://maps.app.goo.gl/c12WNjx5gxdessJv5" target="_blank" class="map-link"><i class="fas fa-map-pin"></i></a></td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td>SD TUNAS HARAPAN</td>
+          <td>SD</td>
+          <td>Mergosono, Kec. Kedungkandang, Kota Malang, Jawa Timur 65134</td>
+          <td><a href="https://maps.app.goo.gl/W8NnMxC9dSREGXGV6" target="_blank" class="map-link"><i class="fas fa-map-pin"></i></a></td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td>SDN MERGOSONO 1</td>
+          <td>SD</td>
+          <td>Jl. Kolonel Sugiono No.189, Mergosono, Kec. Kedungkandang, Kota Malang, Jawa Timur 65148</td>
+          <td><a href="https://maps.app.goo.gl/kVyU2PXPgEPejiRZA" target="_blank" class="map-link"><i class="fas fa-map-pin"></i></a></td>
+        </tr>
+        <tr>
+          <td>6</td>
+          <td>SDN MERGOSONO 2</td>
+          <td>SD</td>
+          <td>Jalan Kol Sugiono No.3 B/25, Mergosono, Kec. Kedungkandang, Kota Malang, Jawa Timur 65134</td>
+          <td><a href="https://maps.app.goo.gl/S7hMHMNWCmiDykgn8" target="_blank" class="map-link"><i class="fas fa-map-pin"></i></a></td>
+        </tr>
+        <tr>
+          <td>7</td>
+          <td>SDN MERGOSONO 3</td>
+          <td>SD</td>
+          <td>Jl. Kol. Sugiono 3B No.88, Mergosono, Kec. Kedungkandang, Kota Malang, Jawa Timur 65134</td>
+          <td><a href="https://maps.app.goo.gl/EP73e4zmxXHa9wgv7" target="_blank" class="map-link"><i class="fas fa-map-pin"></i></a></td>
+        </tr>
+        <tr>
+          <td>8</td>
+          <td>SDN MERGOSONO 5</td>
+          <td>SD</td>
+          <td>2J4P+7XC, Jl. Kol Sugiono 9D, Kotalama, Kec. Kedungkandang, Kota Malang, Jawa Timur 65136</td>
+          <td><a href="https://maps.app.goo.gl/KfQFrQAtLYzNF1kf7" target="_blank" class="map-link"><i class="fas fa-map-pin"></i></a></td>
+        </tr>
+        <tr>
+          <td>9</td>
+          <td>TK AISYIYAH BUSTANUL ATHFAL 6</td>
+          <td>TK</td>
+          <td>Jl. Kolonel Sugiono No.51, Mergosono, Kec. Kedungkandang, Kota Malang, Jawa Timur 65148</td>
+          <td><a href="https://maps.app.goo.gl/L3jsUnXA4bWBCDup9" target="_blank" class="map-link"><i class="fas fa-map-pin"></i></a></td>
+        </tr>
+        <tr>
+          <td>10</td>
+          <td>SMP NURUL HUDA</td>
+          <td>SMP</td>
+          <td>Jl. Kolonel Sugiono No.103, Mergosono, Kec. Kedungkandang, Kota Malang, Jawa Timur 65148</td>
+          <td><a href="https://maps.app.goo.gl/HRT9MSWB23Ehs7Hw9" target="_blank" class="map-link"><i class="fas fa-map-pin"></i></a></td>
+        </tr>
+        <tr>
+          <td>11</td>
+          <td>TK TAMAN PUTRA</td>
+          <td>TK</td>
+          <td>Jl. Kolonel Sugiono No.3B, RW.5, Mergosono, Kec. Kedungkandang, Kota Malang, Jawa Timur 65135</td>
+          <td><a href="https://maps.app.goo.gl/dM2inkRJgYDKurYW9" target="_blank" class="map-link"><i class="fas fa-map-pin"></i></a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- PROFIL PEMBUAT -->
+<section class="card" id="profil">
+  <div class="card-header">
+    <h2><i class="fas fa-user-circle"></i> Profil Pembuat</h2>
+  </div>
+  <div class="profile-content">
+    <div class="profile-info">
+      <div class="info-item">
+        <span class="label"><i class="fas fa-user"></i> Nama:</span>
+        <span class="value">Mario Yudha Pratama</span>
+      </div>
+      <div class="info-item">
+        <span class="label"><i class="fas fa-id-card"></i> NIM:</span>
+        <span class="value">23201117</span>
+      </div>
+      <div class="info-item">
+        <span class="label"><i class="fas fa-building"></i> Institusi:</span>
+        <span class="value">Institut Teknologi dan Bisnis Asia Malang</span>
+      </div>
+    </div>
+    <div class="social-links">
+      <h3>Hubungi Saya</h3>
+      <div class="social-group">
+        <a href="https://wa.me/085643124688" class="social-btn whatsapp" title="WhatsApp">
+          <i class="fab fa-whatsapp"></i> WhatsApp
+        </a>
+        <a href="https://www.instagram.com/pratamaarioo_/?__pwa=1#" class="social-btn instagram" title="Instagram">
+          <i class="fab fa-instagram"></i> Instagram
+        </a>
+        <a href="mailto:riomario090305@gmail.com" class="social-btn email" title="Email">
+          <i class="fas fa-envelope"></i> Email
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 Proyek SIG - Peta Tematik Persebaran Sekolah | Kelurahan Mergosono</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
