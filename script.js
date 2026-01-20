@@ -30,11 +30,32 @@ document.querySelectorAll('.card').forEach(card => {
     if (e.target.closest('.btn') || e.target.closest('a') || e.target.closest('input')) {
       return;
     }
-    
     this.classList.add('active');
     setTimeout(() => {
       this.classList.remove('active');
     }, 200);
+  });
+});
+
+// ===== ANIMASI MEMBESAR UNTUK DAFTAR SEKOLAH =====
+const sekolahRows = document.querySelectorAll('#daftar-sekolah tbody tr');
+sekolahRows.forEach(row => {
+  row.addEventListener('click', function() {
+    this.classList.add('grow-anim');
+    setTimeout(() => {
+      this.classList.remove('grow-anim');
+    }, 400);
+  });
+});
+
+// ===== ANIMASI MEMBESAR UNTUK PROFIL PEMBUAT =====
+const infoItems = document.querySelectorAll('.info-item');
+infoItems.forEach(item => {
+  item.addEventListener('click', function() {
+    this.classList.add('grow-anim');
+    setTimeout(() => {
+      this.classList.remove('grow-anim');
+    }, 400);
   });
 });
 
